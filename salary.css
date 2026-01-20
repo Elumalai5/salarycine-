@@ -1,0 +1,38 @@
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url(professional-lighting-equipment-movie-set-with-smoke-air.jpg);
+  background-size: cover;
+  padding: 20px;
+    font-family: Arial, sans-serif; 
+}
+.container { background: rgba(255, 255, 255, 0.9); 
+    padding:20px; 
+    border-radius:10px; 
+    max-width:800px; 
+    margin:auto; 
+}
+* h1 { text-align:center;
+     color:#333; 
+    }
+
+
+    .form-row { display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; margin-bottom:15px; }
+    input, button { padding:8px; border-radius:5px; border:1px solid #ccc; }
+    button { background:#007bff; color:#fff; cursor:pointer; border:none; }
+    button:hover { background:#0056b3; }
+
+    table { width:100%; border-collapse:collapse; margin-top:20px; }
+    th, td { padding:10px; border:1px solid #ddd; text-align:center; }
+    th { background:#343a40; color:#fff; }
+
+    .paid { background:#d4edda; color:#155724; }
+    .unpaid { background:#f8d7da; color:#721c24; }
+
+    .actions button { margin:0 3px; padding:5px 10px; }
+    .delete { background:#dc3545; }
+    .delete:hover { background:#a71d2a; }
+
+    .download { margin-top:15px; background:#28a745; }
+  
